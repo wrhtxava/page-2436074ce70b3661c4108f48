@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "afc06f13b075238c9b74b4ad",
+  "owner": "wrhtxava",
+  "repo": "page-2436074ce70b3661c4108f48",
+  "title": "VMSSR",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "2436074ce70b3661c4108f48",
+      "a": "VMSSR",
+      "b": "2027官方最新地址导航",
+      "entity": "VMSSR",
+      "brand": "VMSSR",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "5f43a3c0ccafe6245e074ac8149da441dc48713b28abe3263730f01358a301ac",
+      "content": {
+        "primary_entity": "VMSSR",
+        "keyword1": "VMSSR",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "Windows、macOS、Android、iOS 与路由器可按需选用对应客户端。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "结合设备数量与流量需求挑选合适的套餐，再按客户端文档完成订阅配置。",
+          "AI_CLOSING_TITLE": "从适配设备开始",
+          "AI_DESCRIPTION": "，VMSSR 提供基础版、旗舰版与团队版三档选择，月付价格分别为 ¥15、¥35 与 ¥85，按年付可享优惠。基础版每月 100GB 流量，适合 3 台设备以内；旗舰版每月 300GB 流量，支持 5 台设备并配有 IPLC 专线游戏加速优化；团队版每月 1000GB 流量，可支持 20 台设备同时在线。设备选择与订阅周期可直接决定使用体验，建议按实际人数和流量需求对比套餐。",
+          "AI_FEATURES_INTRO": "结合设备数量、流量需求与预算快速定位套餐。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 流量，支持 3 台设备，适合轻度使用者按年付 ¥150 使用。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB 流量，支持 5 台设备，含 IPLC 专线游戏加速优化与优先工单支持。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB 流量，支持 20 台设备，提供 VIP 专属高带宽节点与企业定制路由。",
+          "AI_FEATURE_TITLE_1": "入门用量",
+          "AI_FEATURE_TITLE_2": "均衡性能",
+          "AI_FEATURE_TITLE_3": "多人协作",
+          "AI_GUIDE_INTRO": "先确认设备数量与流量，再按客户端文档完成订阅配置。",
+          "AI_GUIDE_TITLE": "配置步骤",
+          "AI_HERO_INTRO": "VMSSR 提供多档海外加速套餐，覆盖基础版、旗舰版与团队版，可按设备数量、月流量与订阅周期灵活选择。",
+          "AI_HERO_SUBTITLE": "按设备与流量挑套餐",
+          "AI_HIGHLIGHT_1": "基础版 ¥15/月，100GB 流量",
+          "AI_HIGHLIGHT_2": "旗舰版 ¥35/月，300GB 流量",
+          "AI_HIGHLIGHT_3": "团队版 ¥85/月，1000GB 流量",
+          "AI_PLANS_INTRO": "基础版、旗舰版与团队版按月付与年付列出流量、设备数与线路差异，按人数和用量选择即可。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据同时在线设备数量与每月预计流量，在基础版、旗舰版与团队版之间锁定一档。",
+          "AI_STEP_TITLE_1": "选择服务档位",
+          "AI_STEP_TEXT_2": "确认所使用的设备系统与客户端版本，对照适配要求准备安装环境。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_3": "在对应客户端中导入订阅信息，按客户端文档指引完成连接配置。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "VMSSR 加速套餐一览",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "VMSSR 套餐可以中途更换吗？",
+          "AI_FAQ_ANSWER_1": "支持在续费或新周期开始前更换套餐，差价按剩余周期折算。具体操作可在账户中心发起变更。",
+          "AI_FAQ_QUESTION_2": "一个账号能同时登录几台设备？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台，旗舰版支持 5 台，团队版支持 20 台设备同时在线。超出限制时需升级套餐。",
+          "AI_FAQ_QUESTION_3": "按年付比月付省多少？",
+          "AI_FAQ_ANSWER_3": "以基础版为例，月付 ¥15，年付 ¥150，相当于节省约两个月费用。旗舰版与团队版同样按年付有明显优惠。",
+          "AI_FAQ_QUESTION_4": "订阅链接如何在客户端导入？",
+          "AI_FAQ_ANSWER_4": "复制订阅地址后在客户端选择“从剪贴板导入”或手动粘贴，更新节点列表即可。不同客户端导入方式略有差异。",
+          "AI_FAQ_QUESTION_5": "旗舰版的 IPLC 专线适合什么场景？",
+          "AI_FAQ_ANSWER_5": "IPLC 专线针对游戏加速和实时通讯优化，延迟更低、抖动更小，适合对稳定性要求较高的在线游戏与视频会议。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "bfmjk.cn",
+    "host": "bfmjk.cn"
+  },
+  "file_hashes": {
+    "index.html": "7968f34dc53cb77b4ce8810fc6d5c6af1d0d0479d945471a5014b6f0dcb0ce43",
+    "sitemap.xml": "4cfa9df22cbb2e57b39572388720563fd21dff7d1557e62ee9689d2502b683b3",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "43eed2335285a17951bdc53aea4fa6023b1b48ceb75191f60f66b866899936c2",
+    "robots.txt": "2252743cde433b42f8d1cbbcd2c370e1dee6e98ac58a38b73217d59fda4e94a6",
+    "d640cf941b3b0575423e9c88945b13ae.txt": "eec11659be427859edb096abfbab003d6387a7ebf5ff7881d5da098a0d1694c3"
+  },
+  "revision": "4de01102b6e3e19fc476881927260a5f265a2976542bc696431061964dca67d9"
+}
